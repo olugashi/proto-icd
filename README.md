@@ -39,7 +39,7 @@ See [`examples/town-bakery`](examples/town-bakery) for a complete project, and [
 
 The file is not signed, so Windows can show a warning.
 
-From the next version on, each release also has two files for Linux (x64). They contain everything too, and need no network.
+Since version 0.6.0, each release also has two files for Linux (x64). They contain everything too, and need no network.
 
 ### Linux
 
