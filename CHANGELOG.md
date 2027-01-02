@@ -2,13 +2,13 @@
 
 This project follows [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## 0.6.0 - 2027-01-02
 
 - An ICD no longer contains **Sent by**, **Received by**, **Messages per second**, **Exchange** and **Routing key**. It describes only messages, not the system that uses them. Projects that have these details still open. The tool reports them, and the next save removes them. Programs that read them from the ICD need their own configuration.
 - Exported code marks each message that is sent with the comment line `Kind: message`. Proto Monitor needs it to recognize the messages of an ICD.
 - The new example `examples/rabbitmq-csharp` sends and receives the messages of an ICD with RabbitMQ. Its package `ProtoIcd.RabbitMq` can be used with any ICD.
-- proto-icd also runs on Linux: as a program, in `ProtoIcd-linux-x64.tar.gz`, and as a Docker image, in `ProtoIcd-docker.tar.gz`. Both work without a network.
-- A [beginner's guide](docs/user-guide/proto-icd-guide.pdf) explains with pictures how to create an ICD, and what every field means.
+- proto-icd also runs on Linux: as a program, in `ProtoIcd-linux-x64.tar.gz`, and as a Docker image, in `ProtoIcd-docker.tar.gz`. Both work without a network. See the [README](https://github.com/olugashi/proto-icd#linux).
+- A [beginner's guide](https://github.com/olugashi/proto-icd/blob/main/docs/user-guide/proto-icd-guide.pdf) explains with pictures how to create an ICD, and what every field means.
 
 ## 0.5.0 - 2026-12-31
 
